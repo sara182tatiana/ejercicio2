@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio_1</title>
+    <style>
+        header{
+            border: 4px solid red;
+        }
+        hgroup{
+            border: 2px dashed #c70039;
+        }
+        nav{
+            border: 3px solid green;
+            padding: 10px;
+            margin-top: 10px ;
+        }
+        main{
+            border: 4px solid blue;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+        section{
+            border: 3px solid pink;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+        figure{
+            border:2px dotted yellow ;
+            padding: 10px;
+        }
+        aside {
+             border:3px solid purple ;
+            padding: 10px ;
+            margin-top: 10px;
+        }
+        footer{
+            border: 4px solid #581845;
+            padding: 10px;
+        }
+    </style>
+    </head>
+    <body>
+    <header>
+         <hgroup>
+            <h1>La voz de Oruro</h1>
+            <h2>El diario de la capital del Floklore </h2>
+    </hgroup> 
+    <nav>
+        <a href="index.html">inicio</a>
+        <a href="cultura.html">cultura</a>
+        <a href="deportes.html">deportes</a>
+    </nav>
+    </header>
+    <main>
+        <section>
+            <article>
+                <h2>Majestuosa entrada carnaval Floklorica 2026</h2>
+                  <p>
+                    el <mark>Sabado de perenigracion</mark>,miles de devotos bailan por devocion a la virgen.Destaco la espectacular participacion
+                    de <em>Los tobas Zona Central</em>declarado <strong> patrimonio cultura intangible</strong>
+                 </p>
+                 <figure>
+                    <img src="https://i.ytimg.com/vi/hRpC6NMuqR0/sddefault.jpg" alt="bailarines de los Tobas bailando en la Av . 6 de agosto">
+                    <figcaption>
+                        Fotografia : Devotos bailando por la Av . 6 de agosto
+                    </figcaption>
+                 </figure>
+                 <p>
+                    Segun detalla el historiador local en su celebre libro <cite>Raices de Oruro </cite>esta tradicion se remonta a siglos pasados,
+                    uniendo el misticimo andino con la religion catolica.
+                    <a href="https://es.wikipedia.org/wiki/Carnaval_de_Oruro" target="_blank">leer el texto en wikipedia</a>
+                 </p>
+            </article>
+        </section>
+        <aside>
+            <h2>Publicidad Turistica  </h2>
+            <p>
+                Este fin de semana relajate en las aguas termanel <strong>Poopo</strong> ¡A solo 1hroa de la ciudad !
+            </p>
+        </aside>
+    </main>
+    <footer>
+        <address>
+            contactanos en nuestra direccion :
+            <a href="mailto:romansantossara@colegiosocavon2.edu.bo">lopezcallealvaro@colegiosocavon2.edu.bo</a>
+        </address>
+        <address>
+            <p>Todos lpos derechos reservados &copy; 2026</p>
+        </address>
+    </footer>
+</body>
+</html>
